@@ -19,7 +19,13 @@
 	 |
 	<a href="CONTRIBUTING.md">Contribute</a>
 	 |
-	<a href="https://clipy.online">Website</a>
+	
+<a href="https://apps.apple.com/us/app/clipy-ai-screen-recorder/id6836756677">iPhone &amp; iPad</a>
+ |
+<a href="https://play.google.com/store/apps/details?id=online.clipy.android">Android</a>
+ |
+<a href="https://clipy.online">Web app</a>
+
 </p>
 
 <p align="center">
