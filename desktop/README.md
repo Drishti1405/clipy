@@ -10,11 +10,9 @@ in the Windows Start menu, in the menu bar or tray, and in System Settings
 when macOS asks for permissions). You build it yourself from this
 repository. It is built with Tauri 2 (Rust) and a Vite + React window.
 
-Clipy Local is not the Clipy app. The full Clipy app, with share links anyone
-can watch, AI with no keys to manage, search across all your recordings and
-team workspaces, is a separate download at
-[clipy.online/download](https://clipy.online/download). The two can be
-installed side by side.
+
+Clipy Local is not the Clipy app. The full Clipy app, with share links anyone can watch, AI with no keys to manage, search across all your recordings and team workspaces, is available for [iPhone and iPad](https://apps.apple.com/us/app/clipy-ai-screen-recorder/id6836756677), [Android](https://play.google.com/store/apps/details?id=online.clipy.android), and on the [web](https://clipy.online). The desktop app is a separate download at [clipy.online/download](https://clipy.online/download). The two can be installed side by side.
+
 
 ## Build it
 
